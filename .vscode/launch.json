@@ -1,0 +1,1 @@
+{"configurations":[{"console":"integratedTerminal","cwd":"${workspaceFolder}","name":"Rodar animação (main.py)","program":"${workspaceFolder}/main.py","request":"launch","type":"debugpy"},{"console":"integratedTerminal","cwd":"${workspaceFolder}","name":"Gerar GIF (gerar_gif.py)","program":"${workspaceFolder}/gerar_gif.py","request":"launch","type":"debugpy"}],"version":"0.2.0"}
